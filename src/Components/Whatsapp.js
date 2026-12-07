@@ -9,7 +9,7 @@ export default function Whatsapp(){
     return (
         <div className="Whatsapp">
             {/* <button onClick={handlewhatsapp}>Whatsapp</button> */}
-            <img src={wpimage} onClick={handlewhatsapp} className="images"/>
+            <img src={wpimage} onClick={handlewhatsapp} className="images" alt="Open WhatsApp" title="Open WhatsApp"/>
         </div>
     )
 };

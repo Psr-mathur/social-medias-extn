@@ -9,7 +9,7 @@ export default function Telegram(){
     return (
         <div className="Telegram">
             {/* <button onClick={handleTelegram}>Telegram</button> */}
-            <img src={teleimg} onClick={handleTelegram} className="images"/>
+            <img src={teleimg} onClick={handleTelegram} className="images" alt="Open Telegram" title="Open Telegram"/>
         </div>
     )
 };

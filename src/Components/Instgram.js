@@ -9,7 +9,7 @@ export default function Instagram(){
     return (
         <div className="Instagram">
             {/* <button onClick={handleInstagram}>Instagram</button> */}
-            <img src={instaimge} onClick={handleInstagram} className="images"/>
+            <img src={instaimge} onClick={handleInstagram} className="images" alt="Open Instagram" title="Open Instagram"/>
         </div>
     )
 };

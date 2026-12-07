@@ -1,7 +1,22 @@
 {
   "name": "social-medias",
-  "homepage": "https://psr-mathur.github.io/social-medias-extn",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "description": "A Microsoft Edge extension (Manifest V3, built with React) that opens WhatsApp, Telegram, Instagram and Twitter (X) in a new window with one click.",
+  "homepage": ".",
+  "author": "Psr-mathur (https://github.com/Psr-mathur)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Psr-mathur/social-medias-extn.git"
+  },
+  "keywords": [
+    "browser-extension",
+    "edge-extension",
+    "chrome-extension",
+    "manifest-v3",
+    "react",
+    "social-media"
+  ],
   "private": true,
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",
